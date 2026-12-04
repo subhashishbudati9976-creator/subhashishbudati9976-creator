@@ -9,12 +9,6 @@
 <code>subhashish@github ~ $ thisiswhoiam</code>
 </h3>
 
-<img
-  src="./profile/contribution-heatmap.svg"
-  width="100%"
-  alt="GitHub contribution activity"
-/>
-
 <br><br>
 
 <table>
