@@ -43,10 +43,6 @@
 />
 </div>
 
-<img src="./profile/banner.svg" width="100%">
-
-<br>
-
 ---
 
 ## 👨‍💻 ABOUT ME
