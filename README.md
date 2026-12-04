@@ -5,10 +5,6 @@
 
 <div align="center">
 
-<img src="./profile/banner.svg" width="100%">
-
-<br><br>
-
 <h3>
 <code>subhashish@github ~ $ thisiswhoiam</code>
 </h3>
@@ -48,13 +44,15 @@
 <code>CSE • AI • NLP • DEVOPS • SOFTWARE DEVELOPMENT</code>
 
 <br>
-
 <img
   src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=700&lines=BUILDING+%7C+LEARNING+%7C+DEPLOYING;AI+%26+NLP+EXPLORER;DEVOPS+%26+AUTOMATION+ENTHUSIAST"
   alt="Typing animation"
 />
-
 </div>
+
+<img src="./profile/banner.svg" width="100%">
+
+<br>
 
 ---
 
@@ -73,23 +71,23 @@ BUILD → EXPERIMENT → DEBUG → DEPLOY → LEARN
 
 <div align="center">
 
-💻 LANGUAGES
+💻 LANGUAGES<br><br>
 <img src="https://skillicons.dev/icons?i=c,python,java,mysql&theme=dark">
 
-⚙️ DEVELOPMENT
+⚙️ DEVELOPMENT<br><br>
 <img src="https://skillicons.dev/icons?i=html,css,git,github,vscode&theme=dark">
 
-🚀 DEVOPS
+🚀 DEVOPS<br><br>
 <img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions&theme=dark">
 
-🤖 AI / DATA
+🤖 AI / DATA<br><br>
 NLP • Data Analysis
 </div>
  
  --- 
 
 ## 🚀 FEATURED PROJECTS
-🏦 AVENUE
+**🏦 AVENUE**<br>
 Intelligent Branch Service Load & Customer Experience Optimizer
 A data-driven platform designed to analyze branch workload, detect service bottlenecks and support operational decision-making.
 Focus areas
@@ -100,26 +98,30 @@ Focus areas
 - Simulation
 - Customer feedback analysis
 Python Data Analysis Machine Learning FastAPI React Docker
-View Project
-🤖 AI-DRIVEN CHATBOT
+View Project<br>
+
+**🤖 AI-DRIVEN CHATBOT**<br>
 AI-Powered Virtual Assistant
 A containerized conversational AI application integrating the Gemini API with a database-backed backend and DevOps automation.
 Python Gemini API SQLite Docker Jenkins GitHub Actions
-View Project
-🛰️ ODA-CMS
+View Project<br>
+**🛰️ ODA-CMS**<br>
 Orbital Data Processing & Visualization
 A collaborative academic project focused on orbital data processing, simulation, visualization and collision-risk analysis.
-Python React FastAPI PostgreSQL WebGL
-🚆 RAILWAY RESERVATION SYSTEM
+Python React FastAPI PostgreSQL WebGL<br>
+**🚆 RAILWAY RESERVATION SYSTEM**<br>
 A collaborative database-backed application implementing railway search, reservation, cancellation, payment and administrative workflows.
-HTML CSS JavaScript PostgreSQL Supabase
-🌌 GITHUB ACTIVITY
+HTML CSS JavaScript PostgreSQL Supabase<br>
+
+---
+
+## 🌌 GITHUB ACTIVITY
 <div align="center">
 
 <img
-  src="./profile/contribution-heatmap.svg"
+  src="./profile-3d-contrib/profile-night-rainbow.svg"
   width="100%"
-  alt="Contribution heatmap"
+  alt="Contribution universe"
 />
 
 <i>Every contribution is a step forward.</i>
