@@ -47,9 +47,29 @@
   alt="Typing animation"
 /></div>
 
-I'm **Subhashish Budati**, a Computer Science Engineering student interested in building practical software systems and understanding the engineering behind them.
+I build web applications that combine thoughtful frontend experiences with practical backend and AI functionality.
 
-Currently exploring **AI, NLP, DevOps, automation and software development**, while strengthening my foundations in **DSA, databases and programming**.
+I’m a **Computer Science student** at JNTUH College of Engineering Hyderabad, pursuing an integrated B.Tech + M.Tech, and I’m focused on Full-Stack Development and Software Engineering internships.
+
+What I’ve built:
+DRAGON WARRIOR PORTFOLIO : A deployed React and TypeScript portfolio featuring scroll-driven animations and my ZEBX AI assistant.
+
+SAKTHI DENTAL CLINIC WEBSITE : A deployed website with responsive layouts and a cursor-controlled animation system built around a 2,400-frame sequence.
+
+AI-DRIVEN VIRTUAL ASSISTANT : A full-stack chatbot integrating React, FastAPI, a Gemini API, and persistent data storage, with Docker-based services and monitoring tools.
+
+AVENUE: A banking-operations optimization project exploring demand forecasting, bottleneck detection, operational recommendations, and what-if simulation.
+
+During my Full-Stack Developer internship at ShadowFox, I worked on interactive web projects and strengthened my skills in frontend development, UI implementation, debugging, Git/GitHub, and deployment. I’ve also explored AI-focused development through projects and a GenAI-powered data analytics job simulation.
+
+Technologies I work with: React, TypeScript, JavaScript, Python, FastAPI, REST APIs, SQL, Git/GitHub, Docker, and AI API integration.
+
+I enjoy turning ideas into working products, investigating difficult implementation problems, and refining the user experience beyond the basic requirements.
+
+I’m open to Full-Stack Developer Intern and Software Engineering Intern opportunities where I can contribute to real products, learn from experienced engineers, and grow through hands-on development.
+
+I’m actively exploring Full-Stack Developer Intern and Software Engineering Intern opportunities. If your team is building web applications or AI-powered products, I’d be glad to connect.
+
 
 ```text
 BUILD → EXPERIMENT → DEBUG → DEPLOY → LEARN
