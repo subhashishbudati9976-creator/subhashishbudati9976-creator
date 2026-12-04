@@ -1,15 +1,14 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Subhashish Budati</h1>
 
+<h3>
+<code>subhashish@github ~ $ thisiswhoiam</code>
+</h3>
 
 <img src="./gif/higif.gif" alt="Banner" width="100%" />
 
 <div align="center">
 
-<h3>
-<code>subhashish@github ~ $ thisiswhoiam</code>
-</h3>
-
-<br><br>
+<br>
 
 <table>
 <tr>
